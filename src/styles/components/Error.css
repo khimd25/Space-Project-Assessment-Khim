@@ -1,0 +1,11 @@
+.error-message {
+	background: linear-gradient(90deg, #3a003c 0%, #7f5af0 100%);
+	color: #fff;
+	padding: 1rem 1.5rem;
+	border-radius: 8px;
+	margin: 1rem 0;
+	font-weight: bold;
+	box-shadow: 0 2px 12px rgba(127, 90, 240, 0.15);
+	border: 1px solid #c299fc;
+	text-shadow: 0 0 6px #7f5af0;
+}

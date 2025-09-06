@@ -1,0 +1,90 @@
+/* SpacecraftConstructionPage.css - Modern space-themed form styling */
+
+.spacecraft-construction-container {
+  max-width: 480px;
+  margin: 2.5rem auto;
+  background: linear-gradient(135deg, #2d1457 60%, #1a0033 100%);
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(127, 90, 240, 0.18);
+  padding: 2.5rem 2rem 2rem 2rem;
+  color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.spacecraft-construction-title {
+  font-size: 2rem;
+  color: #c299fc;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.spacecraft-construction-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.spacecraft-construction-label {
+  font-size: 1.05rem;
+  color: #a084ca;
+  margin-bottom: 0.3rem;
+}
+
+.spacecraft-construction-input,
+.spacecraft-construction-textarea {
+  padding: 0.7rem 1rem;
+  border-radius: 7px;
+  border: 1.5px solid #7f5af0;
+  background: #181830;
+  color: #f5f5f5;
+  font-size: 1rem;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.spacecraft-construction-input:focus,
+.spacecraft-construction-textarea:focus {
+  border: 1.5px solid #c299fc;
+}
+
+.spacecraft-construction-error {
+  color: #ff4f8b;
+  font-size: 0.98rem;
+  margin-top: -0.7rem;
+  margin-bottom: 0.5rem;
+  text-align: left;
+}
+
+.spacecraft-construction-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 1.2rem;
+}
+
+.spacecraft-construction-btn {
+  background: #7f5af0;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 0.7rem 1.7rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: 0 2px 8px rgba(127, 90, 240, 0.10);
+}
+
+.spacecraft-construction-btn:hover {
+  background: #c299fc;
+}
+
+.spacecraft-construction-btn.cancel {
+  background: #ff4f8b;
+}
+
+.spacecraft-construction-btn.cancel:hover {
+  background: #c299fc;
+}

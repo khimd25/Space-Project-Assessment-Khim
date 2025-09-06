@@ -1,0 +1,60 @@
+.spacecraft-card {
+	background: linear-gradient(135deg, #2d1457 60%, #1a0033 100%);
+	border-radius: 16px;
+	box-shadow: 0 4px 24px rgba(127, 90, 240, 0.15);
+	padding: 1.5rem;
+	margin: 1rem 0;
+	color: #f5f5f5;
+	display: flex;
+	align-items: center;
+	gap: 1.5rem;
+	transition: transform 0.2s, box-shadow 0.2s;
+}
+.spacecraft-card:hover {
+	transform: translateY(-4px) scale(1.02);
+	box-shadow: 0 8px 32px #7f5af0;
+}
+.spacecraft-card__image {
+	width: 100px;
+	height: 100px;
+	object-fit: cover;
+	border-radius: 12px;
+	border: 2px solid #c299fc;
+	background: #181830;
+}
+.spacecraft-card__info {
+	flex: 1;
+}
+.spacecraft-card__name {
+	font-size: 1.5rem;
+	color: #c299fc;
+	margin-bottom: 0.5rem;
+}
+.spacecraft-card__desc {
+	font-size: 1rem;
+	margin-bottom: 0.5rem;
+}
+.spacecraft-card__capacity {
+	font-size: 0.95rem;
+	color: #a084ca;
+	margin-bottom: 1rem;
+}
+.spacecraft-card__view, .spacecraft-card__destroy {
+	margin-right: 0.5rem;
+	background: #7f5af0;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	padding: 0.4rem 1rem;
+	font-size: 1rem;
+	transition: background 0.2s;
+}
+.spacecraft-card__view:hover {
+	background: #c299fc;
+}
+.spacecraft-card__destroy {
+	background: #ff4f8b;
+}
+.spacecraft-card__destroy:hover {
+	background: #c299fc;
+}

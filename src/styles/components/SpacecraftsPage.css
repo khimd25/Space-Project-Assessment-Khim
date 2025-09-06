@@ -1,0 +1,50 @@
+/* SpacecraftsPage.css - Styles for the Spacecrafts page */
+
+.spacecrafts-page {
+  max-width: 900px;
+  margin: 2.5rem auto;
+  padding: 2rem 1.5rem;
+  background: linear-gradient(135deg, #1a0033 60%, #2d1457 100%);
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(127, 90, 240, 0.18);
+  color: #f5f5f5;
+}
+
+.spacecrafts-page h2 {
+  color: #c299fc;
+  font-size: 2rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.spacecrafts-page__build {
+  display: inline-block;
+  background: #7f5af0;
+  color: #fff;
+  border-radius: 8px;
+  padding: 0.7rem 1.7rem;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(127, 90, 240, 0.10);
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.spacecrafts-page__build:hover {
+  background: #c299fc;
+  color: #1a0033;
+}
+
+.spacecrafts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+@media (min-width: 700px) {
+  .spacecrafts-list {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+  }
+}
